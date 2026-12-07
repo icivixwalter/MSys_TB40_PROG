@@ -71,8 +71,8 @@ REM  CODICI DI USCITA: 0 = svuotato / annullato dall'utente, 1 = bloccato o erro
 REM  PER UN ALTRO PROGETTO: cambiare solo NOME_REPO e URL_REPO qui sotto.
 REM ============================================================
 setlocal
-set "NOME_REPO=MSys_AA_PROJECT_E_MASTER_PLAN"
-set "URL_REPO=https://github.com/icivixwalter/MSys_AA_PROJECT_E_MASTER_PLAN.git"
+set "NOME_REPO=MSys_TB40_PROG"
+set "URL_REPO=https://github.com/icivixwalter/MSys_TB40_PROG.git"
 set "BRANCH=main"
 
 REM si posiziona da solo nella cartella del repository (quella di questo bat)

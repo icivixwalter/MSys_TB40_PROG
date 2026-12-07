@@ -41,8 +41,8 @@ REM  CODICI DI USCITA: 0 = creato / annullato dall'utente, 1 = bloccato o errore
 REM  DOPO LA CREAZIONE: per gli aggiornamenti usare git_STATUS+PULL+ADD+COMMIT+PUSH.BAT
 REM ============================================================
 setlocal
-set "NOME_REPO=MSys_AA_PROJECT_E_MASTER_PLAN"
-set "URL_REPO=https://github.com/icivixwalter/MSys_AA_PROJECT_E_MASTER_PLAN.git"
+set "NOME_REPO=MSys_TB40_PROG"
+set "URL_REPO=https://github.com/icivixwalter/MSys_TB40_PROG.git"
 
 REM si posiziona da solo nella cartella del repository (quella di questo bat)
 cd /d "%~dp0"

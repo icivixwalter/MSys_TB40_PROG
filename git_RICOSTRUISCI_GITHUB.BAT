@@ -97,8 +97,8 @@ if /i not "%~1"=="__COPIA_TEMP__" (
 )
 set "PROGETTO=%~2"
 
-set "NOME_REPO=MSys_AA_PROJECT_E_MASTER_PLAN"
-set "URL_REPO=https://github.com/icivixwalter/MSys_AA_PROJECT_E_MASTER_PLAN.git"
+set "NOME_REPO=MSys_TB40_PROG"
+set "URL_REPO=https://github.com/icivixwalter/MSys_TB40_PROG.git"
 set "BRANCH=main"
 
 cd /d "%PROGETTO%"
